@@ -1,1 +1,8 @@
 Paper_ID,Experiment_ID,Cathode,Anode,Substrate,Concentration,Temperature,pH
+
+Paper_ID,Experiment_ID,Reactor_Type,Reactor_Dimensions,Anode_Material,Anode_Dimensions,Cathode_Material,Catalyst,Catalyst_Loading_wt_percent,Substrate,Substrate_Concentration,Buffer,Buffer_Concentration,Temperature,pH,Conductivity,Electrode_Separation,Electrode_Area,External_Resistance,Applied_Voltage,Operating_Duration
+
+P01,P01-E01,Single-chamber MFC,"4 cm x 3 cm cylindrical",Graphite fiber brush,"2.5 cm x 2.5 cm",Activated carbon air cathode,Activated carbon,0,Sodium acetate,1 g/L,Phosphate buffer,50 mM,30 C,6.9,6.94 mS/cm,1 cm,7 cm2,"1000 ohm for CE; 1000-20 ohm for polarization",,24 h batch cycle
+P01,P01-E02,Single-chamber MFC,"4 cm x 3 cm cylindrical",Graphite fiber brush,"2.5 cm x 2.5 cm",Activated carbon air cathode,Fe-N4/AC,0.1,Sodium acetate,1 g/L,Phosphate buffer,50 mM,30 C,6.9,6.94 mS/cm,1 cm,7 cm2,"1000 ohm for CE; 1000-20 ohm for polarization",,24 h batch cycle
+P01,P01-E03,Single-chamber MFC,"4 cm x 3 cm cylindrical",Graphite fiber brush,"2.5 cm x 2.5 cm",Activated carbon air cathode,Fe-N4/AC,1.0,Sodium acetate,1 g/L,Phosphate buffer,50 mM,30 C,6.9,6.94 mS/cm,1 cm,7 cm2,"1000 ohm for CE; 1000-20 ohm for polarization",,24 h batch cycle
+P01,P01-E04,Single-chamber MFC,"4 cm x 3 cm cylindrical",Graphite fiber brush,"2.5 cm x 2.5 cm",Activated carbon air cathode,Fe-N4/AC,10,Sodium acetate,1 g/L,Phosphate buffer,50 mM,30 C,6.9,6.94 mS/cm,1 cm,7 cm2,"1000 ohm for CE; 1000-20 ohm for polarization",,24 h batch cycle
