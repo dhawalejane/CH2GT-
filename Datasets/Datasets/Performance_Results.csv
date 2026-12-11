@@ -1,1 +1,29 @@
-Paper_ID,Experiment_ID,Power_Density,Current_Density,Coulombic_Efficiency,Voltage
+
+Paper_ID,Experiment_ID,Outcome_ID,Parameter,Value,Uncertainty,Unit,Test_Condition,Source_Location,Extraction_Method,Notes
+
+P01,P01-E01,O01,Maximum_Power_Density,2.0,0.01,W/m2,Polarization test,Section 3.1 Figure 1A,Reported in text,Plain activated carbon cathode
+P01,P01-E02,O02,Maximum_Power_Density,2.0,0.1,W/m2,Polarization test,Section 3.1 Figure 1A,Reported in text,0.1 wt% Fe-N4/AC
+P01,P01-E03,O03,Maximum_Power_Density,2.3,0.04,W/m2,Polarization test,Section 3.1 Figure 1A,Reported in text,1.0 wt% Fe-N4/AC
+P01,P01-E04,O04,Maximum_Power_Density,2.5,0.1,W/m2,Polarization test,Section 3.1 Figure 1A,Reported in text,10 wt% Fe-N4/AC
+P01,P01-E01,O05,Coulombic_Efficiency,13,0.2,%,External resistance 1000 ohm,Section 3.3 Figure 5C,Reported in text,Plain activated carbon cathode
+P01,P01-E04,O06,Coulombic_Efficiency,20,0.5,%,External resistance 1000 ohm,Section 3.3 Figure 5C,Reported in text,10 wt% Fe-N4/AC
+P01,P01-E01,O07,Water_Evaporation,2.5,0.1,mL,One 24 h batch cycle,Section 3.3 Figure 5A,Reported in text,Plain activated carbon cathode
+P01,P01-E04,O08,Water_Evaporation,1.2,0.2,mL,One 24 h batch cycle,Section 3.3 Figure 5A,Reported in text,10 wt% Fe-N4/AC
+P01,P01-E01,O09,Water_Contact_Angle,83,5,degree,After 1 second,Section 3.2 Figure 4,Reported in text,Plain activated carbon cathode
+P01,P01-E04,O10,Water_Contact_Angle,110,4,degree,After 1 second,Section 3.2 Figure 4,Reported in text,10 wt% Fe-N4/AC
+P01,P01-E01,O11,Stable_Cell_Voltage,591,0.4,mV,Day 4 cycle,Section 3.3 Figure 5B,Reported in text,Average of 10 voltage points in middle of cycle
+P01,P01-E04,O12,Stable_Cell_Voltage,621,0.3,mV,Day 4 cycle,Section 3.3 Figure 5B,Reported in text,Average of 10 voltage points in middle of cycle
+P01,P01-E01,O13,Stable_Voltage_Duration,0.6,,day,Day 4 cycle,Section 3.3 Figure 5B,Reported in text,Duration before voltage started to decline
+P01,P01-E04,O14,Stable_Voltage_Duration,0.9,,day,Day 4 cycle,Section 3.3 Figure 5B,Reported in text,Duration before voltage started to decline
+
+P01,P01-E01,O15,Cathode_Open_Circuit_Potential,360,6,mV,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,Plain activated carbon cathode
+P01,P01-E03,O16,Cathode_Open_Circuit_Potential,426,10,mV,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,1.0 wt% Fe-N4/AC
+P01,P01-E04,O17,Cathode_Open_Circuit_Potential,453,8,mV,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,10 wt% Fe-N4/AC
+P01,P01-E01,O18,Cathode_Specific_Resistance,25,1,mOhm m2,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,Plain activated carbon cathode
+P01,P01-E02,O19,Cathode_Specific_Resistance,27,1,mOhm m2,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,0.1 wt% Fe-N4/AC
+P01,P01-E03,O20,Cathode_Specific_Resistance,29,2,mOhm m2,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,1.0 wt% Fe-N4/AC
+P01,P01-E04,O21,Cathode_Specific_Resistance,27,1,mOhm m2,Electrode potential slope analysis,Section 3.1 Figure 1B,Reported in text,10 wt% Fe-N4/AC
+P01,P01-ALL,O22,Anode_Open_Circuit_Potential,274,3,mV,Across MFC reactors,Section 3.1 Figure 1C,Reported in text,Average anode value across reactors
+P01,P01-ALL,O23,Anode_Specific_Resistance,12,1,mOhm m2,Across MFC reactors,Section 3.1 Figure 1C,Reported in text,Average anode value across reactors
+P01,P01-E01,O24,LSV_Cathode_Potential_at_7_A_m2,0.100,,V vs SHE,Abiotic electrochemical cell,Section 3.1 Figure 1D,Reported in text,Plain activated carbon cathode
+P01,P01-E04,O25,LSV_Cathode_Potential_at_7_A_m2,0.164,,V vs SHE,Abiotic electrochemical cell,Section 3.1 Figure 1D,Reported in text,10 wt% Fe-N4/AC
